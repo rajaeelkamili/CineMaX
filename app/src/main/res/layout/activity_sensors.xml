@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_dark"
+    android:fitsSystemWindows="true">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="48dp"
+        android:paddingBottom="16dp"
+        android:background="@color/background_surface">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@android:drawable/ic_media_previous"
+            android:background="@drawable/icon_bg"
+            android:contentDescription="Back"
+            android:layout_marginEnd="16dp"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="📡 Sensors Dashboard"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Lumière -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardBackgroundColor="@color/card_background"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="💡 Ambient Light" android:textColor="@color/accent_gold" android:textSize="13sp" android:textStyle="bold" android:letterSpacing="0.08" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvLightValue"  android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-- lux" android:textColor="@color/text_primary" android:textSize="22sp" android:textStyle="bold"/>
+                    <ProgressBar android:id="@+id/pbLight" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="8dp" android:progressTint="@color/accent_gold" android:layout_marginVertical="8dp"/>
+                    <TextView android:id="@+id/tvLightAdvice" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Measuring..." android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Gyroscope -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardBackgroundColor="@color/card_background"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🌀 Gyroscope" android:textColor="#7C4DFF" android:textSize="13sp" android:textStyle="bold" android:letterSpacing="0.08" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvGyroX" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="X: --" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvGyroY" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Y: --" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvGyroZ" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Z: --" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvGyroStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="4dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Proximité -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardBackgroundColor="@color/card_background"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📏 Proximity" android:textColor="#00BCD4" android:textSize="13sp" android:textStyle="bold" android:letterSpacing="0.08" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvProximityValue"  android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-- cm" android:textColor="@color/text_primary" android:textSize="22sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tvProximityStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" android:textColor="@color/text_secondary" android:textSize="13sp" android:layout_marginTop="4dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Magnétomètre -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardBackgroundColor="@color/card_background"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🧭 Magnetometer" android:textColor="#4CAF50" android:textSize="13sp" android:textStyle="bold" android:letterSpacing="0.08" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvMagX" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="X: --" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvMagY" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Y: --" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvMagZ" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Z: --" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvCompass" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="🧭 --" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold" android:layout_marginTop="6dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Accéléromètre -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardBackgroundColor="@color/card_background"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📱 Accelerometer" android:textColor="@color/accent_red" android:textSize="13sp" android:textStyle="bold" android:letterSpacing="0.08" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvAccX" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="X: --" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvAccY" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Y: --" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvAccZ" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Z: --" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                    <TextView android:id="@+id/tvOrientation" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="4dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Pression -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                app:cardBackgroundColor="@color/card_background"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🌡️ Barometer" android:textColor="#FF7043" android:textSize="13sp" android:textStyle="bold" android:letterSpacing="0.08" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvPressure" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-- hPa" android:textColor="@color/text_primary" android:textSize="22sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tvAltitude" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="🏔 -- m" android:textColor="@color/text_secondary" android:textSize="14sp" android:layout_marginTop="4dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

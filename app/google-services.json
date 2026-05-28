@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647860264742",
+    "project_id": "moviesapp-elkamili",
+    "storage_bucket": "moviesapp-elkamili.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647860264742:android:b83f987f59d30a4f996be7",
+        "android_client_info": {
+          "package_name": "com.example.moviesapp_elkamili"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASXjnY1M7-vHLNyrvGbuG-Ab4vCQgoWP8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="background_dark">#0A0A0F</color>
+    <color name="background_surface">#12121A</color>
+    <color name="card_background">#1A1A27</color>
+    <color name="card_elevated">#22223A</color>
+
+    <!-- Brand -->
+    <color name="accent_red">#E50914</color>
+    <color name="accent_red_dark">#B20710</color>
+    <color name="accent_gold">#F5C518</color>
+    <color name="accent_gold_dark">#C9A227</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B3B3B3</color>
+    <color name="text_tertiary">#666680</color>
+    <color name="text_hint">#444460</color>
+
+    <!-- UI -->
+    <color name="divider">#1E1E30</color>
+    <color name="overlay_dark">#CC000000</color>
+    <color name="ripple">#33E50914</color>
+    <color name="shimmer_base">#1A1A27</color>
+    <color name="shimmer_highlight">#2A2A3F</color>
+
+    <!-- Chat -->
+    <color name="bubble_user">#E50914</color>
+    <color name="bubble_ai">#1E1E30</color>
+    <color name="bubble_ai_text">#E0E0FF</color>
+
+    <!-- Couleurs manquantes -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="button_blue">#1565C0</color>
+    <color name="button_green">#2E7D32</color>
+    <color name="sensor_card">#1E1E2E</color>
+</resources>

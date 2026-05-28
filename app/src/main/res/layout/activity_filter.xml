@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:fitsSystemWindows="true">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="80dp"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="24dp">
+
+                <ImageButton
+                    android:id="@+id/btnBack"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:src="@android:drawable/ic_media_previous"
+                    android:background="@drawable/icon_bg"
+                    android:contentDescription="Back"
+                    android:layout_marginEnd="16dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="🎛️ Advanced Filters"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"/>
+            </LinearLayout>
+
+            <!-- Card Note -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardBackgroundColor="@color/card_background"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/tvRatingValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="⭐ Min rating: 0.0"
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <SeekBar
+                        android:id="@+id/seekRating"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:max="100"
+                        android:progressTint="@color/accent_red"
+                        android:thumbTint="@color/accent_red"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Card Année -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardBackgroundColor="@color/card_background"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/tvYearValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📅 Min year: 1950"
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <SeekBar
+                        android:id="@+id/seekYear"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:max="75"
+                        android:progressTint="@color/accent_red"
+                        android:thumbTint="@color/accent_red"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Card Adulte -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardBackgroundColor="@color/card_background"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+
+                <CheckBox
+                    android:id="@+id/cbHideAdult"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🔞 Hide adult content (+18)"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp"
+                    android:buttonTint="@color/accent_red"
+                    android:padding="16dp"/>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Card Genres -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardBackgroundColor="@color/card_background"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🎭 Genres"
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="12dp"/>
+
+                    <!-- Grille 2 colonnes -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <CheckBox android:id="@+id/cbAction"    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="🥊 Action"    android:textColor="@color/text_secondary" android:buttonTint="@color/accent_red"/>
+                        <CheckBox android:id="@+id/cbComedy"    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="😂 Comedy"    android:textColor="@color/text_secondary" android:buttonTint="@color/accent_red"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <CheckBox android:id="@+id/cbDrama"     android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="🎭 Drama"     android:textColor="@color/text_secondary" android:buttonTint="@color/accent_red"/>
+                        <CheckBox android:id="@+id/cbHorror"    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="👻 Horror"    android:textColor="@color/text_secondary" android:buttonTint="@color/accent_red"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <CheckBox android:id="@+id/cbScifi"     android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="🚀 Sci-Fi"    android:textColor="@color/text_secondary" android:buttonTint="@color/accent_red"/>
+                        <CheckBox android:id="@+id/cbRomance"   android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="💕 Romance"   android:textColor="@color/text_secondary" android:buttonTint="@color/accent_red"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <CheckBox android:id="@+id/cbAnimation" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="🎨 Animation" android:textColor="@color/text_secondary" android:buttonTint="@color/accent_red"/>
+                        <CheckBox android:id="@+id/cbThriller"  android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="😱 Thriller"  android:textColor="@color/text_secondary" android:buttonTint="@color/accent_red"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <CheckBox android:id="@+id/cbDocu"      android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="📽 Documentary" android:textColor="@color/text_secondary" android:buttonTint="@color/accent_red"/>
+                        <CheckBox android:id="@+id/cbFantasy"   android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="🧙 Fantasy"   android:textColor="@color/text_secondary" android:buttonTint="@color/accent_red"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Card Tri -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                app:cardBackgroundColor="@color/card_background"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🔀 Sort by"
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="12dp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <Button android:id="@+id/btnSortPopularity" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:text="🔥" android:background="@drawable/button_primary_bg" android:textColor="#FFF" android:layout_marginEnd="4dp"/>
+                        <Button android:id="@+id/btnSortRating"     android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:text="⭐" android:background="@drawable/icon_bg"         android:textColor="@color/text_secondary" android:layout_marginEnd="4dp"/>
+                        <Button android:id="@+id/btnSortYear"       android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:text="📅" android:background="@drawable/icon_bg"         android:textColor="@color/text_secondary" android:layout_marginEnd="4dp"/>
+                        <Button android:id="@+id/btnSortTitle"      android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:text="🔤" android:background="@drawable/icon_bg"         android:textColor="@color/text_secondary"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Boutons Apply / Reset -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnApplyFilters"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="✓  Apply"
+                    android:textColor="#FFF"
+                    android:textStyle="bold"
+                    android:background="@drawable/button_primary_bg"
+                    android:layout_marginEnd="8dp"/>
+
+                <Button
+                    android:id="@+id/btnResetFilters"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="↺  Reset"
+                    android:textColor="@color/text_primary"
+                    android:background="@drawable/button_outline_bg"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

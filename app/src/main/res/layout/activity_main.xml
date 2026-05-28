@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:fitsSystemWindows="true"
+    tools:context=".MainActivity">
+
+    <!-- AppBar collapsible -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/background_dark"
+        app:elevation="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_scrollFlags="scroll|enterAlways|snap">
+
+            <!-- Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingHorizontal="20dp"
+                android:paddingTop="16dp"
+                android:paddingBottom="12dp"
+                android:gravity="center_vertical">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/greetingText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Good evening 👋"
+                        android:textSize="13sp"
+                        android:textColor="@color/text_tertiary"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="CINEMAX"
+                        android:textSize="26sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/accent_red"
+                        android:letterSpacing="0.12"/>
+                </LinearLayout>
+
+                <!-- Bouton secousse (dé) -->
+                <TextView
+                    android:id="@+id/btnShake"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:text="🎲"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:background="@drawable/icon_bg"
+                    android:layout_marginEnd="6dp"/>
+
+                <!-- 🆕 Bouton Filtres -->
+                <TextView
+                    android:id="@+id/btnFilter"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:text="🔍"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:background="@drawable/icon_bg"
+                    android:layout_marginEnd="6dp"/>
+
+                <!-- 🆕 Bouton Capteurs -->
+                <TextView
+                    android:id="@+id/btnSensors"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:text="📡"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:background="@drawable/icon_bg"
+                    android:layout_marginEnd="6dp"/>
+
+                <!-- Bouton micro voix -->
+                <ImageButton
+                    android:id="@+id/btnVoiceSearch"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@android:drawable/ic_btn_speak_now"
+                    android:background="@drawable/icon_bg"
+                    android:contentDescription="Voice search"
+                    android:padding="10dp"
+                    android:layout_marginEnd="6dp"/>
+
+                <!-- Bouton Chat CineBot -->
+                <TextView
+                    android:id="@+id/btnChatHeader"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:text="🤖"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:background="@drawable/icon_bg"/>
+
+            </LinearLayout>
+
+            <!-- Barre de recherche -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/search_bar_bg"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@android:drawable/ic_menu_search"
+                    android:alpha="0.5"
+                    android:layout_marginEnd="10dp"/>
+
+                <EditText
+                    android:id="@+id/editTextSearch"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:hint="@string/search_hint"
+                    android:textColorHint="@color/text_hint"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:background="@null"
+                    android:inputType="text"
+                    android:imeOptions="actionSearch"
+                    android:maxLines="1"/>
+            </LinearLayout>
+
+            <!-- Tabs catégories -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:paddingHorizontal="12dp"
+                android:layout_marginBottom="8dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/tabPopular"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_popular"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF"
+                        android:gravity="center"
+                        android:background="@drawable/tab_active_bg"
+                        android:paddingHorizontal="16dp"
+                        android:layout_marginEnd="8dp"/>
+
+                    <TextView
+                        android:id="@+id/tabTopRated"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_top_rated"
+                        android:textSize="13sp"
+                        android:textColor="@color/text_secondary"
+                        android:gravity="center"
+                        android:background="@drawable/tab_inactive_bg"
+                        android:paddingHorizontal="16dp"
+                        android:layout_marginEnd="8dp"/>
+
+                    <TextView
+                        android:id="@+id/tabUpcoming"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_upcoming"
+                        android:textSize="13sp"
+                        android:textColor="@color/text_secondary"
+                        android:gravity="center"
+                        android:background="@drawable/tab_inactive_bg"
+                        android:paddingHorizontal="16dp"
+                        android:layout_marginEnd="8dp"/>
+
+                    <TextView
+                        android:id="@+id/tabNowPlaying"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_now_playing"
+                        android:textSize="13sp"
+                        android:textColor="@color/text_secondary"
+                        android:gravity="center"
+                        android:background="@drawable/tab_inactive_bg"
+                        android:paddingHorizontal="16dp"/>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+        </LinearLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Contenu principal -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingHorizontal="12dp"
+        android:paddingBottom="72dp"
+        android:clipToPadding="false"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+
+    <!-- Bottom Navigation flottante -->
+    <!-- Bottom Nav flottante -->
+    <include
+        layout="@layout/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_gravity="bottom"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

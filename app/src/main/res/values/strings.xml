@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CineMax</string>
+
+    <!-- Main -->
+    <string name="greeting">Good evening 👋</string>
+    <string name="app_title">CINEMAX</string>
+    <string name="search_hint">Search for a movie...</string>
+    <string name="popular_label">🔥 Popular Movies</string>
+    <string name="voice_search">Voice Search</string>
+    <string name="favorites">Favorites</string>
+    <string name="history">History</string>
+
+    <!-- Detail -->
+    <string name="play_trailer">▶  Play Trailer</string>
+    <string name="no_trailer">▶  No Trailer</string>
+    <string name="add_favorite">♡ Favorite</string>
+    <string name="remove_favorite">♥ Favorite</string>
+    <string name="added_favorite">Added to favorites!</string>
+    <string name="removed_favorite">Removed from favorites</string>
+    <string name="no_description">No description available.</string>
+    <string name="chat_with_ai">🤖 Ask CineBot</string>
+    <string name="nearest_cinema">Nearest Cinema</string>
+    <string name="activate_gps">Please activate GPS</string>
+    <string name="details">▶  Details</string>
+
+    <!-- Favorites -->
+    <string name="my_favorites">♥ My Favorites</string>
+    <string name="my_history">📺 History</string>
+    <string name="empty_favorites">No favorites yet.</string>
+    <string name="empty_history">No recently watched movies.</string>
+    <string name="clear_history">Clear</string>
+    <string name="history_cleared">History cleared.</string>
+
+    <!-- Chat -->
+    <string name="chat_hint">Ask a question about a movie...</string>
+    <string name="cinebot_name">CineBot AI</string>
+    <string name="cinebot_online">● Online</string>
+    <string name="cinebot_welcome">Hello! 🎬 I\'m CineBot, your cinema assistant. Ask me anything about movies, actors or directors!</string>
+    <string name="send">➤</string>
+
+    <!-- Errors -->
+    <string name="error_loading">Failed to load.</string>
+    <string name="error_no_internet">❌ No internet connection.</string>
+    <string name="voice_unavailable">Voice recognition not available</string>
+    <string name="invalid_movie_id">Invalid movie ID</string>
+    <string name="surprise_movie">🎲 Surprise movie!</string>
+
+    <!-- Settings -->
+    <string name="language_settings">Language</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_ar">العربية</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Detail -->
+    <string name="label_synopsis">Synopsis</string>
+    <string name="label_cast">Cast</string>
+    <string name="label_similar">Similar Movies</string>
+
+    <!-- Settings -->
+    <string name="settings_title">⚙️ Settings</string>
+    <string name="save">✓  Save</string>
+    <string name="sign_out">Sign out</string>
+
+    <!-- Tabs -->
+    <string name="tab_popular">🔥 Popular</string>
+    <string name="tab_top_rated">⭐ Top Rated</string>
+    <string name="tab_upcoming">🎬 Upcoming</string>
+    <string name="tab_now_playing">▶ Now Playing</string>
+
+    <string name="splash_tagline">Your movies. Your world.</string>
+    <string name="sign_in_title">Sign In</string>
+    <string name="welcome_back">Welcome back 👋</string>
+    <string name="no_account">No account yet? </string>
+    <string name="sign_up">Sign Up →</string>
+    <string name="sign_in_btn">Sign In</string>
+    <string name="create_account_title">Create Account</string>
+    <string name="register_subtitle">Join millions of movie lovers 🎥</string>
+    <string name="create_account_btn">Create Account</string>
+    <string name="language_label">🌐 Language</string>
+    <string name="voice_prompt">Say a movie name...</string>
+
+    <!-- Validation -->
+    <string name="error_email_required">Email required</string>
+    <string name="error_password_required">Password required</string>
+    <string name="error_password_min">Minimum 8 characters</string>
+    <string name="error_password_match">Passwords don\'t match</string>
+    <string name="error_check_credentials">Check your credentials</string>
+
+    <!-- Auth errors -->
+    <string name="error_wrong_credentials">❌ Incorrect email or password.</string>
+    <string name="error_invalid_email">❌ Invalid email.</string>
+    <string name="error_login_failed">❌ Login failed. Please try again.</string>
+
+    <!-- Success -->
+    <string name="register_success">Account created! Sign in now 🎉</string>
+    <string name="register_failed">Registration failed. Please try again.</string>
+
+    <string name="greeting_morning">Good morning 🌅</string>
+    <string name="greeting_afternoon">Good afternoon ☀️</string>
+    <string name="greeting_evening">Good evening 👋</string>
+
+    <string name="sender_you">You</string>
+    <string name="thinking">⏳ Thinking...</string>
+
+</resources>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="48dp"
+            android:paddingBottom="16dp"
+            android:background="@color/background_surface">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/settings_title"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"/>
+        </LinearLayout>
+
+        <!-- Langue -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/language_label"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_secondary"
+            android:layout_margin="20dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgLanguage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp">
+
+            <RadioButton
+                android:id="@+id/rbEn"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="🇬🇧  English"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                android:buttonTint="@color/accent_red"/>
+
+            <RadioButton
+                android:id="@+id/rbFr"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="🇫🇷  Français"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                android:buttonTint="@color/accent_red"/>
+
+            <RadioButton
+                android:id="@+id/rbAr"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="🇲🇦  العربية"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                android:buttonTint="@color/accent_red"/>
+
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnSaveLang"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="@string/save"
+            android:textColor="@color/accent_red"
+            android:background="@drawable/button_outline_bg"
+            android:layout_margin="24dp"/>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sign_out"
+            android:textColor="@color/accent_red"
+            android:background="@drawable/button_outline_bg"
+            android:layout_marginHorizontal="24dp"/>
+
+    </LinearLayout>
+
+    <!-- Bottom Nav flottante -->
+    <include
+        layout="@layout/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_gravity="bottom"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

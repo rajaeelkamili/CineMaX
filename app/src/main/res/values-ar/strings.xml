@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CineMax</string>
+    <string name="greeting">مساء الخير 👋</string>
+    <string name="app_title">CINEMAX</string>
+    <string name="search_hint">ابحث عن فيلم...</string>
+    <string name="popular_label">🔥 الأفلام الشائعة</string>
+    <string name="voice_search">البحث الصوتي</string>
+    <string name="favorites">المفضلة</string>
+    <string name="history">السجل</string>
+    <string name="play_trailer">▶  مشاهدة الإعلان</string>
+    <string name="no_trailer">▶  لا يوجد إعلان</string>
+    <string name="add_favorite">♡ مفضلة</string>
+    <string name="remove_favorite">♥ مفضلة</string>
+    <string name="added_favorite">تمت الإضافة إلى المفضلة!</string>
+    <string name="removed_favorite">تمت الإزالة من المفضلة</string>
+    <string name="no_description">لا يوجد وصف متاح.</string>
+    <string name="chat_with_ai">🤖 اسأل CineBot</string>
+    <string name="nearest_cinema">أقرب سينما</string>
+    <string name="activate_gps">يرجى تفعيل GPS</string>
+    <string name="my_favorites">♥ المفضلة</string>
+    <string name="my_history">📺 السجل</string>
+    <string name="empty_favorites">لا توجد أفلام مفضلة بعد.</string>
+    <string name="empty_history">لا توجد أفلام تمت مشاهدتها مؤخراً.</string>
+    <string name="clear_history">مسح</string>
+    <string name="history_cleared">تم مسح السجل.</string>
+    <string name="chat_hint">اطرح سؤالاً عن فيلم...</string>
+    <string name="cinebot_name">CineBot AI</string>
+    <string name="cinebot_online">● متصل</string>
+    <string name="cinebot_welcome">مرحباً! 🎬 أنا CineBot، مساعدك السينمائي. اسألني عن أي فيلم أو ممثل أو مخرج!</string>
+    <string name="send">➤</string>
+    <string name="error_loading">فشل التحميل.</string>
+    <string name="error_no_internet">❌ لا يوجد اتصال بالإنترنت.</string>
+    <string name="voice_unavailable">التعرف على الصوت غير متاح</string>
+    <string name="invalid_movie_id">معرف الفيلم غير صالح</string>
+    <string name="surprise_movie">🎲 فيلم مفاجأة!</string>
+    <string name="language_settings">اللغة</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_ar">العربية</string>
+    <string name="details">▶  التفاصيل</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Detail -->
+    <string name="label_synopsis">ملخص</string>
+    <string name="label_cast">طاقم التمثيل</string>
+    <string name="label_similar">أفلام مشابهة</string>
+
+    <!-- Settings -->
+    <string name="settings_title">⚙️ الإعدادات</string>
+    <string name="save">✓  حفظ</string>
+    <string name="sign_out">تسجيل الخروج</string>
+
+    <!-- Tabs -->
+    <string name="tab_popular">🔥 الأكثر شعبية</string>
+    <string name="tab_top_rated">⭐ الأعلى تقييماً</string>
+    <string name="tab_upcoming">🎬 قادم قريباً</string>
+    <string name="tab_now_playing">▶ يُعرض الآن</string>
+    <string name="splash_tagline">أفلامك. عالمك.</string>
+    <string name="sign_in_title">تسجيل الدخول</string>
+    <string name="welcome_back">مرحباً بعودتك 👋</string>
+    <string name="no_account">ليس لديك حساب؟ </string>
+    <string name="sign_up">إنشاء حساب →</string>
+    <string name="sign_in_btn">دخول</string>
+    <string name="create_account_title">إنشاء حساب</string>
+    <string name="register_subtitle">انضم لملايين عشاق السينما 🎥</string>
+    <string name="create_account_btn">إنشاء الحساب</string>
+    <string name="language_label">🌐 اللغة</string>
+    <string name="voice_prompt">قل اسم فيلم ...</string>
+
+    <!-- Validation -->
+    <string name="error_email_required">البريد الإلكتروني مطلوب</string>
+    <string name="error_password_required">كلمة المرور مطلوبة</string>
+    <string name="error_password_min">8 أحرف على الأقل</string>
+    <string name="error_password_match">كلمات المرور غير متطابقة</string>
+    <string name="error_check_credentials">تحقق من بيانات الدخول</string>
+
+    <!-- Auth errors -->
+    <string name="error_wrong_credentials">❌ البريد أو كلمة المرور غير صحيحة.</string>
+    <string name="error_invalid_email">❌ بريد إلكتروني غير صالح.</string>
+    <string name="error_login_failed">❌ فشل تسجيل الدخول. حاول مجدداً.</string>
+
+    <!-- Success -->
+    <string name="register_success">تم إنشاء الحساب! سجّل الدخول الآن 🎉</string>
+    <string name="register_failed">فشل التسجيل. حاول مجدداً.</string>
+
+    <string name="greeting_morning">صباح الخير 🌅</string>
+    <string name="greeting_afternoon">مساء الخير ☀️</string>
+    <string name="greeting_evening">مساء الخير 👋</string>
+
+    <string name="sender_you">أنت</string>
+    <string name="thinking">⏳ جاري التفكير...</string>
+</resources>
