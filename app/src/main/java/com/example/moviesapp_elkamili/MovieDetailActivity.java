@@ -46,7 +46,7 @@ public class MovieDetailActivity extends AppCompatActivity implements OnMapReady
 
     private static final String TAG                       = "MovieDetailActivity";
     private static final int    LOCATION_PERMISSION_CODE = 1001;
-    private static final String TMDB_API_KEY             = "80fa522bf899c23f656e712c4a62ea0b";
+    private static final String TMDB_API_KEY             = BuildConfig.TMDB_API_KEY;
     private static final LatLng CINEMA_LOCATION          = new LatLng(33.5896, -7.6035);
 
     private TextView  descriptionTextView, nameTextView;
