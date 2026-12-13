@@ -39,7 +39,7 @@ import java.util.Random;
 import android.widget.TextView;
 
 public class MainActivity extends BaseActivity {
-    private static final String TMDB_API_KEY = "80fa522bf899c23f656e712c4a62ea0b";
+    private static final String TMDB_API_KEY = BuildConfig.TMDB_API_KEY;
     private static final String BASE_URL     = "https://api.themoviedb.org/3/movie/popular";
     private static final String SEARCH_URL   = "https://api.themoviedb.org/3/search/movie";
     private static final String TAG          = "MainActivity";

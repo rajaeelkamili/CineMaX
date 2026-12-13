@@ -32,7 +32,7 @@
 
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyBNxVDzhFE0q57T3234gPjzE1_1ICAFy_0" />
+            android:value="${MAPS_API_KEY}" />
 
         <!-- Splash — point d'entrée -->
         <activity

@@ -21,7 +21,7 @@ Module : Systèmes Embarqués
 
 ## Lancer le projet
 1. Ouvrir le dossier dans Android Studio (JDK 17, Gradle fourni via `gradlew`).
-2. Renseigner vos propres clés d'API (TMDB, OpenRouter pour le chatbot, Google Maps) : ne publiez jamais de clé dans le dépôt.
+2. Copier `local.properties.example` en `local.properties` (ignoré par git) et y mettre vos propres clés : `TMDB_API_KEY`, `OPENROUTER_API_KEY` (chatbot), `MAPS_API_KEY` (Google Maps). Sans clé, l'application compile mais les films, le chatbot et la carte ne fonctionnent pas. Ajoutez aussi votre propre `google-services.json` si vous utilisez Firebase.
 3. Lancer sur un appareil réel pour tester les capteurs et le NFC (l'émulateur ne les simule pas tous).
 
 ## Structure

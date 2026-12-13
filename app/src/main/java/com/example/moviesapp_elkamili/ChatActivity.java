@@ -29,7 +29,7 @@ import java.util.concurrent.Executors;
 
 public class ChatActivity extends AppCompatActivity {
 
-    private static final String OPENROUTER_API_KEY = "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";
+    private static final String OPENROUTER_API_KEY = BuildConfig.OPENROUTER_API_KEY;
     private static final String OPENROUTER_URL     = "https://openrouter.ai/api/v1/chat/completions";
     private static final String MODEL              = "openai/gpt-oss-120b:free";
     private static final String TAG                = "ChatActivity";
