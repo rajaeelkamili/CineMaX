@@ -1,4 +1,6 @@
-# 🎬 CineMax — MoviesApp ELKAMILI
+# 🎬 CineMax, MoviesApp ELKAMILI
+
+![Android](https://img.shields.io/badge/Android-Java-3DDC84?style=flat&logo=android&logoColor=white) ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 Application Android Native développée en Java + XML
 Module : Systèmes Embarqués
@@ -16,6 +18,18 @@ Module : Systèmes Embarqués
 - Dashboard 6 capteurs en temps réel
 - NFC — partage de films physique
 - Multilingue : Français / Anglais / Arabe
+
+## Lancer le projet
+1. Ouvrir le dossier dans Android Studio (JDK 17, Gradle fourni via `gradlew`).
+2. Renseigner vos propres clés d'API (TMDB, OpenRouter pour le chatbot, Google Maps) : ne publiez jamais de clé dans le dépôt.
+3. Lancer sur un appareil réel pour tester les capteurs et le NFC (l'émulateur ne les simule pas tous).
+
+## Structure
+```
+app/src/main/java/   activités et logique (Java)
+app/src/main/res/    mises en page XML, ressources, traductions FR / EN / AR
+VHDL/                exercices du module (hors application)
+```
 
 ## Démo vidéo
 [▶️ Voir la démo](https://drive.google.com/file/d/19IQc9v_ZfxVGtoR1q22UCvyTiDo5w8zm/view?usp=sharing)
